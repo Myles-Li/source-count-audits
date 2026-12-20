@@ -1,0 +1,9 @@
+passive exact means 52 partitions x 1024 graphs
+anchors, joint correction, preflight and reuse OK
+mixed overlap 7 1 1 210 [(0, 78), (1, 111), (2, 15), (3, 5), (4, 1)]
+mixed overlap 8 1 2 280 [(0, 36), (1, 72), (2, 126), (3, 27), (4, 12), (5, 6), (7, 1)]
+mixed overlap 9 2 1 3780 [(0, 1686), (1, 1644), (2, 381), (3, 58), (4, 10), (5, 1)]
+mixed overlap 10 2 2 6300 [(0, 1224), (1, 2376), (2, 1818), (3, 660), (4, 159), (5, 48), (6, 14), (8, 1)]
+conditional residual laws 737
+dependent emission factorizations 1281
+sensitivity example 3/4 837/1232

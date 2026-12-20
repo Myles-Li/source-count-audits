@@ -1,0 +1,28 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+0df444a360eaa60ab8c11dca51a86af692955474
+
+lean -j2 --stdin < Anchor.lean b5c584c9e384a71a70d33b29f42ca484c1b497e2fdb92c27c75512e610c545a8
+'Evidence.unbiased' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Evidence.explicit_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+elapsed 2.47
+lean -j2 --stdin < Audit.lean 2820517c1df3e2f8487b4085d7bda0277c17ff2046e857e6950060ec18c08851
+'SourceAudit.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceAudit.kl_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceAudit.adaptive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceAudit.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceAudit.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceAudit.batch_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceAudit.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+elapsed 7.09
+lean -j2 --stdin < Moments.lean 63eb205f9df238b0ea3bd994e0f866653608d7462b9771e5fd77f0d67b8375aa
+'SourceMoments.reservoir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceMoments.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceMoments.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceMoments.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceMoments.same_visible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceMoments.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+elapsed 5.98
+PASS

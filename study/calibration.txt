@@ -1,0 +1,53 @@
+usable {'train': 6000, 'dev': 1000, 'test': 1000}
+pool train None 6000
+recall 0.7175666666666667
+joint-hit probability [1.         0.71756667 0.56613889 0.469925   0.4032    ]
+train-iid vs train-joint weights, expected total 1.0 1.0 per-record variance 0.0984 0.0984
+size 2 P(no flag) 0.28243 under iid 0.28243 weighted count 1.0 target one
+train-iid vs train-joint weights, expected total 1.09951 1.0 per-record variance 0.06098 0.0693
+size 3 P(no flag) 0.13101 under iid 0.07977 weighted count 1.09951 target one
+train-iid vs train-joint weights, expected total 1.12617 1.0 per-record variance 0.04475 0.04925
+size 4 P(no flag) 0.07579 under iid 0.02253 weighted count 1.12617 target one
+train-iid vs train-joint weights, expected total 1.15654 1.0 per-record variance 0.03406 0.037
+size 5 P(no flag) 0.05007 under iid 0.00636 weighted count 1.15654 target one
+pool test None 1000
+recall 0.7235
+train-iid vs train-joint weights, expected total 0.99173 0.99173 per-record variance 0.09713 0.09713
+size 2 P(no flag) 0.2765 under iid 0.2765 weighted count 1.0 target one
+train-iid vs train-joint weights, expected total 1.0888 0.98802 per-record variance 0.0592 0.06738
+size 3 P(no flag) 0.1264 under iid 0.07645 weighted count 1.09542 target one
+train-iid vs train-joint weights, expected total 1.10813 0.98217 per-record variance 0.04215 0.0464
+size 4 P(no flag) 0.0706 under iid 0.02114 weighted count 1.11662 target one
+train-iid vs train-joint weights, expected total 1.1322 0.97523 per-record variance 0.03064 0.0333
+size 5 P(no flag) 0.0442 under iid 0.00584 weighted count 1.14057 target one
+pool test \bdogs?\b 242
+recall 0.7504132231404959
+train-iid vs train-joint weights, expected total 0.95423 0.95423 per-record variance 0.09094 0.09094
+size 2 P(no flag) 0.24959 under iid 0.24959 weighted count 1.0 target one
+train-iid vs train-joint weights, expected total 1.03169 0.92589 per-record variance 0.0489 0.05608
+size 3 P(no flag) 0.1011 under iid 0.06229 weighted count 1.06892 target one
+train-iid vs train-joint weights, expected total 1.03081 0.90059 per-record variance 0.03032 0.03347
+size 4 P(no flag) 0.04814 under iid 0.01555 weighted count 1.07728 target one
+train-iid vs train-joint weights, expected total 1.04399 0.88082 per-record variance 0.01931 0.02091
+size 5 P(no flag) 0.02562 under iid 0.00388 weighted count 1.08897 target one
+pool train \bdogs?\b 1527
+recall 0.7535036018336607
+joint-hit probability [1.         0.7535036  0.61355599 0.5197446  0.45055665]
+train-iid vs train-joint weights, expected total 1.0 1.0 per-record variance 0.08178 0.08178
+size 2 P(no flag) 0.2465 under iid 0.2465 weighted count 1.0 target one
+train-iid vs train-joint weights, expected total 1.08065 1.0 per-record variance 0.04994 0.05578
+size 3 P(no flag) 0.10655 under iid 0.06076 weighted count 1.08065 target one
+train-iid vs train-joint weights, expected total 1.1077 1.0 per-record variance 0.03643 0.03972
+size 4 P(no flag) 0.06041 under iid 0.01498 weighted count 1.1077 target one
+train-iid vs train-joint weights, expected total 1.12973 1.0 per-record variance 0.02748 0.02954
+size 5 P(no flag) 0.0389 under iid 0.00369 weighted count 1.12973 target one
+pool test \bdogs?\b 242
+recall 0.7504132231404959
+train-iid vs train-joint weights, expected total 1.0041 1.0041 per-record variance 0.08247 0.08247
+size 2 P(no flag) 0.24959 under iid 0.24959 weighted count 1.0 target one
+train-iid vs train-joint weights, expected total 1.07247 0.99335 per-record variance 0.04759 0.0532
+size 3 P(no flag) 0.1011 under iid 0.06229 weighted count 1.06892 target one
+train-iid vs train-joint weights, expected total 1.08157 0.97447 per-record variance 0.02994 0.03283
+size 4 P(no flag) 0.04814 under iid 0.01555 weighted count 1.07728 target one
+train-iid vs train-joint weights, expected total 1.09321 0.95933 per-record variance 0.01948 0.02097
+size 5 P(no flag) 0.02562 under iid 0.00388 weighted count 1.08897 target one

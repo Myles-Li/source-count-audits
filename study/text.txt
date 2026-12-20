@@ -1,0 +1,39 @@
+usable {'train': 6000, 'dev': 1000, 'test': 1000}
+pool train None 6000
+pool dev None 1000
+dev matched {'pairs': np.float64(0.4896), 'cluster': np.float64(0.8583), 'row': np.float64(0.95), 'triangle': np.float64(0.7771), 'wedge': np.float64(0.8062), 'hard': np.float64(0.7562), 'global': np.float64(0.5542), 'pair+tri': np.float64(0.9), 'row+cluster': np.float64(0.9562), 'all': np.float64(0.9562)}
+dev mixed {'pairs': np.float64(0.7792), 'cluster': np.float64(0.8104), 'row': np.float64(0.8021), 'triangle': np.float64(0.7167), 'wedge': np.float64(0.7188), 'hard': np.float64(0.8062), 'global': np.float64(0.7667), 'pair+tri': np.float64(0.7854), 'row+cluster': np.float64(0.8354), 'all': np.float64(0.8396)}
+pool test None 1000
+pool test \bdogs?\b 242
+test 0 matched 24 trained matched {'pairs': np.float64(0.50667), 'cluster': np.float64(0.89333), 'row': np.float64(0.97556), 'triangle': np.float64(0.79667), 'wedge': np.float64(0.79778), 'hard': np.float64(0.78444), 'global': np.float64(0.51667), 'pair+tri': np.float64(0.86222), 'row+cluster': np.float64(0.97667), 'all': np.float64(0.97778)}
+paired pairs 0.47111 433 9
+paired row+cluster 0.00111 2 1
+paired cluster 0.08444 85 9
+test 1 mixed 24 trained mixed {'pairs': np.float64(0.81667), 'cluster': np.float64(0.85556), 'row': np.float64(0.85111), 'triangle': np.float64(0.70444), 'wedge': np.float64(0.73333), 'hard': np.float64(0.84222), 'global': np.float64(0.77889), 'pair+tri': np.float64(0.83333), 'row+cluster': np.float64(0.86), 'all': np.float64(0.85444)}
+paired pairs 0.03778 78 44
+paired row+cluster -0.00556 0 5
+paired cluster -0.00111 29 30
+test 2 matched 36 trained matched {'pairs': np.float64(0.53444), 'cluster': np.float64(0.9), 'row': np.float64(0.97778), 'triangle': np.float64(0.8), 'wedge': np.float64(0.81111), 'hard': np.float64(0.77556), 'global': np.float64(0.48), 'pair+tri': np.float64(0.89111), 'row+cluster': np.float64(0.97111), 'all': np.float64(0.97556)}
+paired pairs 0.44111 409 12
+paired row+cluster 0.00444 5 1
+paired cluster 0.07556 73 5
+test 3 mixed 36 trained mixed {'pairs': np.float64(0.79333), 'cluster': np.float64(0.82556), 'row': np.float64(0.82889), 'triangle': np.float64(0.68222), 'wedge': np.float64(0.71222), 'hard': np.float64(0.82667), 'global': np.float64(0.75778), 'pair+tri': np.float64(0.82111), 'row+cluster': np.float64(0.83667), 'all': np.float64(0.83778)}
+paired pairs 0.04444 89 49
+paired row+cluster 0.00111 6 5
+paired cluster 0.01222 41 30
+test 4 matched 24 trained matched {'pairs': np.float64(0.51444), 'cluster': np.float64(0.64556), 'row': np.float64(0.77444), 'triangle': np.float64(0.59111), 'wedge': np.float64(0.58556), 'hard': np.float64(0.61111), 'global': np.float64(0.51889), 'pair+tri': np.float64(0.60556), 'row+cluster': np.float64(0.77333), 'all': np.float64(0.77667)}
+paired pairs 0.26222 336 100
+paired row+cluster 0.00333 16 13
+paired cluster 0.13111 194 76
+test 5 mixed 24 trained mixed {'pairs': np.float64(0.67889), 'cluster': np.float64(0.75556), 'row': np.float64(0.73111), 'triangle': np.float64(0.61333), 'wedge': np.float64(0.62778), 'hard': np.float64(0.74667), 'global': np.float64(0.68222), 'pair+tri': np.float64(0.60778), 'row+cluster': np.float64(0.67222), 'all': np.float64(0.65111)}
+paired pairs -0.02778 184 209
+paired row+cluster -0.02111 30 49
+paired cluster -0.10444 94 188
+test 6 long 24 trained mixed {'pairs': np.float64(0.80778), 'cluster': np.float64(0.83778), 'row': np.float64(0.83333), 'triangle': np.float64(0.72667), 'wedge': np.float64(0.72222), 'hard': np.float64(0.84222), 'global': np.float64(0.79222), 'pair+tri': np.float64(0.82), 'row+cluster': np.float64(0.83444), 'all': np.float64(0.83222)}
+paired pairs 0.02444 79 57
+paired row+cluster -0.00222 3 5
+paired cluster -0.00556 32 37
+test 7 matched 24 trained mixed {'pairs': np.float64(0.51333), 'cluster': np.float64(0.72222), 'row': np.float64(0.70222), 'triangle': np.float64(0.24111), 'wedge': np.float64(0.29889), 'hard': np.float64(0.70667), 'global': np.float64(0.50667), 'pair+tri': np.float64(0.61556), 'row+cluster': np.float64(0.69444), 'all': np.float64(0.69556)}
+paired pairs 0.18222 200 36
+paired row+cluster 0.00111 9 8
+paired cluster -0.02667 42 66
