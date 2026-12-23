@@ -1,8 +1,10 @@
 # Counting sources from noisy links and exact pair audits
 
-A search tool finds six accounts. Did three sources each get quoted twice, or did one get quoted three times alongside three other sources? Both give exactly three pairs with a common source. A system that can check the original records might want to know how many checks it needs before relying on a source count.
+A search tool finds six reports. Three sources might each have been quoted twice. Or one source might have been quoted three times, alongside three other sources quoted once each. Both cases give exactly three pairs with a common source, yet one has three sources and the other four. How many pairs must we check against the original records to get a reliable count?
 
-This project studies that question for bounded groups and an observed noisy graph. Existing work covers sampled component counts, candidate-link verification, noisy motif corrections and detection of planted matchings. Our main result gives a rate for **all adaptive pair-audit policies estimating the count**, together with a procedure that chooses centers in advance. [Paper](paper.pdf) · [Editable source](paper.typ) · [Lean scope](proof/README.md) · [Experiments](study/README.md)
+This project studies that question for bounded groups and an observed noisy graph. Existing work covers sampled component counts, candidate-link verification, noisy motif corrections and detection of planted matchings. Our main result gives a rate for **all adaptive pair-audit policies estimating the count**, together with a procedure that chooses centers in advance. [Paper](paper.pdf) · [LaTeX source](paper.tex) · [Rebuild the PDF](BUILD.md) · [Lean scope](proof/README.md) · [Experiments](study/README.md)
+
+**Version 1.1** sets the full paper in the official JMLR preprint style. The results, experiments and scope of the Lean proofs are unchanged. [Version 1.0](https://github.com/Myles-Li/source-count-audits/tree/v1.0) retains the original PDF. The [legacy Typst source](paper.typ) stays available for existing links.
 
 ## Main findings
 
@@ -23,30 +25,27 @@ If reliable source IDs can be kept, use them. The model addresses situations in 
 
 ## Reproduce
 
-Version 1.0. Python 3.13.7 was used. In an unpacked copy run the following from the top directory. The first two commands require only the standard library.
+Version 1.1. Python 3.13.7 was used. In an unpacked copy run the following from the top directory. The first two commands require only the standard library.
 
 ```sh
 python -B audit.py
 python -B verify.py
 ```
 
-The example prints a half and three paid queries, followed by a half. Verification checks the SHA-256 manifest and reruns exact finite tests. The manifest covers distributed files other than itself. Preserve line endings for hash checks. [check.py](check.py) enumerates all five-record truth partitions and all 1,024 observation graphs, compares the general estimator with a bitset implementation, checks hard-cap aborts and answer reuse, enumerates mixed overlaps, and reconstructs residual posterior weights from original likelihoods.
+The example prints a half and three paid queries, followed by a half. Verification checks the SHA-256 manifest and reruns exact finite tests. The manifest covers all files in the archive except the manifest itself. Preserve line endings for hash checks. [check.py](check.py) enumerates all five-record truth partitions and all 1,024 observation graphs, compares the general estimator with a bitset implementation, checks hard-cap aborts and answer reuse, enumerates mixed overlaps, and reconstructs residual posterior weights from original likelihoods.
 
 [Audit functions](audit.py) expect a symmetric binary zero-diagonal list of lists. The oracle receives two zero-based indices and returns a Boolean. All estimators return fractions of n. Pass rational inputs from fractions.Fraction for exact small checks. For unknown b the final square root is floating point. No numerical certification is provided for arbitrary floating-point input.
 
 * `anchors(X, oracle, a, t, m, rng)` returns the normalized estimate and number paid. The result is `(None, 0)` if preflight fails. Supply 1 ≤ t ≤ n and an instance of random.Random. Optional pi is indexed from zero with pi[0] = 1. The all_edges option queries full rows regardless of signal.
 * `passive(X, a, B, b)` enumerates cliques up to B. Omit b for Section 5. A high empirical mean triggers a default of 1. `passive_three` uses integer triangle, wedge and edge counts for B = 3. Its time includes constructing bitsets and scanning all pairs. Outputs can lie outside the parameter range. Clipping to [1/B,1] cannot increase absolute error.
 * [Lean verification](proof/README.md) is separate from the Python checks. [Data replay](study/README.md) is optional and requires the external archives. No datasets are bundled.
-* Build the English manuscript with the Typst Python package 0.15.2 and Libertinus Serif available. The recorded compiler identifies itself as Typst 0.15.1. Font and PDF backend differences may affect bytes. Use an alternate filename to preserve the manifest.
-
-```sh
-python -c "import typst; typst.compile('paper.typ', output='rebuilt.pdf', timestamp=1797724800)"
-```
+* To reproduce the 18-page preprint, follow [BUILD.md](BUILD.md). The build uses Tectonic and a checksum-verified copy of the official style. The graph checks above need neither. Git also tracks a line-ending policy, excluded from archive exports to match the [manifest](SHA256SUMS).
 
 ## Attribution and licenses
 
 Research and original code developed with OpenAI Codex. See Section 16 for mathematical dependencies and the bibliography for original contributions. The paper has no author line and has not received external peer review.
 
-* Original Python, Lean and build configuration files (including the study scripts) are under the [MIT license](LICENSE-MIT). Keep the copyright and permission notices with substantial copies.
-* The original paper, its Typst source, tables, README files and original written explanations are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite *Counting sources from noisy links and exact pair audits*, version 1.0, with the source link where obtained and the license. Indicate changes.
+* Original project Python (including the study and style retrieval scripts), Lean and build configuration files are under the [MIT license](LICENSE-MIT). Keep the copyright and permission notices with substantial copies.
+* The original paper, its text and tables in LaTeX and Typst, the README files and original documentation are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite *Counting sources from noisy links and exact pair audits*, [version 1.1](https://github.com/Myles-Li/source-count-audits/tree/v1.1), with the source link and the license. Indicate changes.
+* The AI4Math 2.0 scripts [build.py](build.py) and [check_pdf.py](check_pdf.py) and the starter used for the LaTeX skeleton retain their [separate MIT notice](STYLE-LICENSE). [JMLR’s style](https://github.com/JmlrOrg/jmlr-style-file/blob/f413f638b407af76074813f8f88a82a7a5a81e9d/jmlr2e.sty) is obtained directly from upstream and is outside the project licenses. This independent preprint has no journal affiliation.
 * Reference outputs are supplied for verification. No exclusive rights are asserted over facts or numbers. Third-party tools, library output, fonts, data, names and referenced works remain under their own terms. No third-party archive, external source code or model weights are licensed here. See [source notices](study/README.md). The manifest supplies integrity information only.
